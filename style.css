@@ -1,0 +1,92 @@
+body.dark {
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: white;
+}
+
+body.light {
+  background: #f1f5f9;
+  color: black;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* THEME BUTTON */
+.theme-btn {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}
+
+/* CARD */
+.card {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 15px;
+  width: 320px;
+  max-height: 90vh;
+  overflow-y: auto;
+  text-align: center;
+  animation: fadeIn 0.5s ease;
+}
+
+/* INPUTS */
+input, select, button {
+  width: 100%;
+  margin: 6px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+/* BUTTON */
+button {
+  background: #0072ff;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* PROGRESS */
+.progress {
+  background: #1e293b;
+  height: 10px;
+  border-radius: 10px;
+}
+
+#progressBar {
+  height: 10px;
+  width: 0%;
+  background: lime;
+  transition: 0.4s;
+}
+
+/* LIST */
+li {
+  background: #1e293b;
+  margin: 5px 0;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {opacity:0; transform:translateY(20px);}
+  to {opacity:1; transform:translateY(0);}
+}
+
+/* DASHBOARD */
+canvas {
+  max-width: 100%;
+  margin: 10px 0;
+}

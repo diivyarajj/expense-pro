@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Expense Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark">
+
+<button onclick="toggleTheme()" class="theme-btn">🌙 / ☀️</button>
+
+<!-- LOGIN -->
+<div class="card" id="loginCard">
+  <h2>🔐 Login</h2>
+  <input id="email" placeholder="Email">
+  <input id="password" type="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+</div>
+
+<!-- APP -->
+<div class="card" id="appCard" style="display:none;">
+
+  <h1>💸 Expense Pro</h1>
+
+  <button onclick="logout()">🚪 Logout</button>
+
+  <a href="dashboard.html"><button>📊 Dashboard</button></a>
+
+  <input id="budget" placeholder="Monthly Budget">
+
+  <select id="category">
+    <option>Food</option>
+    <option>Travel</option>
+    <option>Bills</option>
+    <option>Shopping</option>
+  </select>
+
+  <input id="name" placeholder="Expense name">
+  <input id="amount" type="number" placeholder="Amount">
+
+  <button onclick="addExpense()">Add Expense</button>
+
+  <div class="progress">
+    <div id="progressBar"></div>
+  </div>
+
+  <p id="message"></p>
+
+  <ul id="list"></ul>
+
+  <h3 id="total"></h3>
+
+</div>
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
